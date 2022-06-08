@@ -85,19 +85,6 @@ Checklist de necessidades básicas/interessantes que o editor deve suprir
 - [x] [Suporte a emojis](vim/emojis)
 - [x] [Spell check](vim/spell.md)
 
-## Vim x Neovim
-Lista de problemas em ambos editores
-
-- [ ] Vim issues
-    - [ ] Erro com colorscheme com `:source $MYVIMRC`
-- [ ] Nvim Issues
-    - [ ] Autopopup estranho/pequeno/feio e lento
-        > Resolve com `set wildmode=list:full` mas exibe desnecessariamente todas opções
-    - [x] Instalação no windows precisa do scoop
-        > Vem zipado o qt para windows
-    - [ ] Paste com <s-insert> não funciona (importante para colar `:comandos`)
-    - [ ] Tilde (`~`) não aparece com `~` + `<espaço>`, ruim para `guw` e `gUw` ([issue](https://github.com/equalsraf/neovim-qt/issues/270))
-
 ## Funcionalidades
 
 ### Atualizar arquivo
