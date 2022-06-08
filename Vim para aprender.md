@@ -4,5 +4,5 @@ Lista de comandos, teclas ou funcionalidades para aprender
 - [ ] lw, cw do quickfix
 - [ ] go to definition (ctags)
 - [ ] funcionamento de highlight e syntax
-- [x] [comandos :diff](vim/diff.md)
+- [x] comandos :diff
 - [x] Ver sobre spellcheck

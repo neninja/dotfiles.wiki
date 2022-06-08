@@ -6,14 +6,14 @@
 - [x] reload vimrc
 - [x] auto popup vim (plugin buga as vezes...)
 - [x] spellcheck inglês e português
-- [x] [plugins](vim/packages.md)
+- [x] plugins
 - [x] snippets
     - [x] trigger opcional
     - [ ] devem aparecer em popup ([ideia #1](https://vi.stackexchange.com/questions/7750/how-do-i-manage-and-remember-many-abbreviations-in-my-vimrc))
     - [x] labels com highlight
     - [x] labels com valores padrão
     - [x] identar corretamente
-- [ ] [git (com e sem plugin)](vim/git.md)
+- [ ] git (com e sem plugin)
     - [ ] não ser afetado ao salvar um arquivo no vim e alterar `^M`
     - [x] stage/unstage facilmente
     - [x] commit rápido

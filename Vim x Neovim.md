@@ -7,6 +7,6 @@ Lista de problemas em ambos editores
         > Resolve com `set wildmode=list:full` mas exibe desnecessariamente todas opções
     - [x] Instalação no windows precisa do scoop
         > Vem zipado o qt para windows
-    - [ ] Paste com <s-insert> não funciona (importante para colar `:comandos`)
+    - [ ] Paste com `<s-insert>` não funciona (importante para colar `:comandos`)
     - [ ] Tilde (`~`) não aparece com `~` + `<espaço>`, ruim para `guw` e `gUw` ([issue](https://github.com/equalsraf/neovim-qt/issues/270))
 

@@ -536,6 +536,8 @@ Both lists have relatively clear roles IMO: the quickfix list (and thus the quic
 :Grepper -tool ag -side<CR><word>
 ```
 
+> Melhore as buscas com `:GrepperAgP` instalando [Silver searcher](https://github.com/ggreer/the_silver_searcher)
+
 ## Search e replace
 
 ### Sem plugins
