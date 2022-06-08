@@ -1,5 +1,3 @@
-# Linux
-
 ## Comandos
 
 | Comando                                             | Categoria        | Descrição                                                            |
