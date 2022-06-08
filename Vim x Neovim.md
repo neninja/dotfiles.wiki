@@ -10,3 +10,12 @@ Lista de problemas em ambos editores
     - [ ] Paste com `<s-insert>` não funciona (importante para colar `:comandos`)
     - [ ] Tilde (`~`) não aparece com `~` + `<espaço>`, ruim para `guw` e `gUw` ([issue](https://github.com/equalsraf/neovim-qt/issues/270))
 
+
+## Pontos positivos Vim
+
+- `packs` para plugins sem gerenciador de plugins
+- Gvim funcional no Windows e Linux
+
+## Pontos positivos Neovim
+
+- LSP client nativo
