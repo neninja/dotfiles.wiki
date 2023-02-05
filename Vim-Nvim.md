@@ -9,22 +9,19 @@
 - [x] plugins
 - [x] snippets
     - [x] trigger opcional
-    - [ ] devem aparecer em popup ([ideia #1](https://vi.stackexchange.com/questions/7750/how-do-i-manage-and-remember-many-abbreviations-in-my-vimrc))
+    - [x] devem aparecer em popup (nvim: luasnip + cmp)
     - [x] labels com highlight
     - [x] labels com valores padrão
     - [x] identar corretamente
-- [ ] git (com e sem plugin)
+- [ ] git
     - [ ] não ser afetado ao salvar um arquivo no vim e alterar `^M`
     - [x] stage/unstage facilmente
     - [x] commit rápido
     - [x] stage um arquivo rápido
     - [x] diff de modifieds/stageds/untrackeds com a HEAD
     - [x] diff de merge conflicts
-- [ ] netrw
-    - [ ] copiar, mover, deletar, renomear um arquivo
-    - [ ] copiar, mover, deletar, renomear multiplos arquivos
-    - [ ] bookmarks
-    - [ ] corrigir netrwtreelisting
+- [x] explorador de arquivos
+    - [x] copiar, mover, deletar, renomear um arquivo (nvim-three)
 - [x] renderizar emojis corretamente
 
 ## Dicas
